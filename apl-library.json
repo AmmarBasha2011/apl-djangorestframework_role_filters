@@ -1,0 +1,20 @@
+{
+  "name": "djangorestframework_role_filters",
+  "package": "djangorestframework-role-filters",
+  "version": "1.0.0",
+  "title": "مكتبة djangorestframework_role_filters — مكتبة rest_framework_role_filters للغة APL للغة APL",
+  "description": "مكتبة rest_framework_role_filters للغة APL. كلمات عربية للغة APL تلف حزمة rest_framework_role_filters.",
+  "entry": "djangorestframework_role_filters_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "djangorestframework-role-filters"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "djangorestframework_role_filters"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-djangorestframework_role_filters"
+}
